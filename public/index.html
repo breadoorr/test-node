@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>User Management System</h1>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#" id="nav-home" class="active">Home</a></li>
+                <li><a href="#" id="nav-register">Register</a></li>
+                <li><a href="#" id="nav-login">Login</a></li>
+                <li><a href="#" id="nav-profile" class="hidden">Profile</a></li>
+                <li><a href="#" id="nav-admin" class="hidden">Admin Dashboard</a></li>
+                <li><a href="#" id="nav-logout" class="hidden">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home-section" class="section active">
+            <h2>Welcome to User Management System</h2>
+            <p>This is a simple frontend to test the User Management API.</p>
+            <p>Please register or login to access the features.</p>
+        </section>
+
+        <!-- Register Section -->
+        <section id="register-section" class="section">
+            <h2>Register</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="register-fullName">Full Name</label>
+                    <input type="text" id="register-fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-dateOfBirth">Date of Birth</label>
+                    <input type="date" id="register-dateOfBirth" name="dateOfBirth" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-email">Email</label>
+                    <input type="email" id="register-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" name="password" required>
+                </div>
+                <button type="submit">Register</button>
+            </form>
+        </section>
+
+        <!-- Login Section -->
+        <section id="login-section" class="section">
+            <h2>Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" name="password" required>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile-section" class="section">
+            <h2>User Profile</h2>
+            <div id="profile-data">
+                <p>Loading profile data...</p>
+            </div>
+            <div class="form-group">
+                <label for="status-toggle">Account Status</label>
+                <select id="status-toggle">
+                    <option value="active">Active</option>
+                    <option value="inactive">Inactive</option>
+                </select>
+                <button id="update-status-btn">Update Status</button>
+            </div>
+        </section>
+
+        <!-- Admin Dashboard Section -->
+        <section id="admin-section" class="section">
+            <h2>Admin Dashboard</h2>
+            <div id="users-list">
+                <p>Loading users...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 User Management System</p>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
